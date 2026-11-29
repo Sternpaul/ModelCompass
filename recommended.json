@@ -1,8 +1,74 @@
 {
   "meta": {
-    "generated_at": "2026-11-29T04:07:20.499452+00:00",
+    "generated_at": "2026-11-29T13:08:04.683319+00:00",
     "description": "Per-benchmark shortlists. No score mixing. Each list is a pure ranking from one source.",
     "benchmarks": {
+      "arena_agent": {
+        "source": "https://arena.ai/leaderboard/agent",
+        "subdir": "arena",
+        "model_count": 0,
+        "top_n": 0
+      },
+      "arena_code": {
+        "source": "https://arena.ai/leaderboard/code",
+        "subdir": "arena",
+        "model_count": 0,
+        "top_n": 0
+      },
+      "arena_document": {
+        "source": "https://arena.ai/leaderboard/document",
+        "subdir": "arena",
+        "model_count": 0,
+        "top_n": 0
+      },
+      "arena_image-edit": {
+        "source": "https://arena.ai/leaderboard/image-edit",
+        "subdir": "arena",
+        "model_count": 0,
+        "top_n": 0
+      },
+      "arena_image-to-video": {
+        "source": "https://arena.ai/leaderboard/image-to-video",
+        "subdir": "arena",
+        "model_count": 0,
+        "top_n": 0
+      },
+      "arena_search": {
+        "source": "https://arena.ai/leaderboard/search",
+        "subdir": "arena",
+        "model_count": 0,
+        "top_n": 0
+      },
+      "arena_text-to-image": {
+        "source": "https://arena.ai/leaderboard/text-to-image",
+        "subdir": "arena",
+        "model_count": 0,
+        "top_n": 0
+      },
+      "arena_text-to-video": {
+        "source": "https://arena.ai/leaderboard/text-to-video",
+        "subdir": "arena",
+        "model_count": 0,
+        "top_n": 0
+      },
+      "arena_text": {
+        "source": "https://arena.ai/leaderboard/text",
+        "subdir": "arena",
+        "model_count": 0,
+        "top_n": 0
+      },
+      "arena_video-edit": {
+        "source": "https://arena.ai/leaderboard/video-edit",
+        "subdir": "arena",
+        "model_count": 0,
+        "top_n": 0
+      },
+      "arena_vision": {
+        "source": "https://arena.ai/leaderboard/vision",
+        "subdir": "arena",
+        "model_count": 0,
+        "top_n": 0
+      },
       "benchlm_agentic": {
         "source": "https://benchlm.ai/data/models.json",
         "subdir": "benchlm",
@@ -66,6 +132,17 @@
     }
   },
   "recommended": {
+    "arena_agent": [],
+    "arena_code": [],
+    "arena_document": [],
+    "arena_image-edit": [],
+    "arena_image-to-video": [],
+    "arena_search": [],
+    "arena_text-to-image": [],
+    "arena_text-to-video": [],
+    "arena_text": [],
+    "arena_video-edit": [],
+    "arena_vision": [],
     "benchlm_agentic": [
       {
         "model": "gpt-6-astra",
@@ -757,8 +834,8 @@
     "or_usage_tokens": [
       {
         "model": "deepseek/deepseek-v4.1-flash-20261017",
-        "tokens": 90662304558280,
-        "requests": 1143231854,
+        "tokens": 90662535622807,
+        "requests": 1143273191,
         "rank": 1
       },
       {
@@ -775,14 +852,14 @@
       },
       {
         "model": "z-ai/glm-5.3-flash-20260826",
-        "tokens": 12216175467901,
-        "requests": 475287992,
+        "tokens": 12216287009626,
+        "requests": 475389285,
         "rank": 4
       },
       {
         "model": "openai/gpt-6-luna-20260922",
-        "tokens": 7430561302948,
-        "requests": 646674994,
+        "tokens": 7430599882384,
+        "requests": 646684092,
         "rank": 5
       },
       {
@@ -799,8 +876,8 @@
       },
       {
         "model": "moonshotai/kimi-k3.1-pro-20261023",
-        "tokens": 4694607257914,
-        "requests": 62873680,
+        "tokens": 4694614631741,
+        "requests": 62874980,
         "rank": 8
       },
       {
