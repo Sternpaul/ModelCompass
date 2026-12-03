@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-01T22:24:31.414005+00:00",
+    "generated_at": "2026-12-03T03:36:22.900121+00:00",
     "method": "borda_count",
     "description": "Placement agreement across benchmarks. No score mixing — counts how many top-10 lists each model appears in.",
     "N": 10
@@ -111,29 +111,6 @@
       }
     },
     {
-      "model": "claude-fable-5-1",
-      "top_appearances": 4,
-      "borda_points": 23,
-      "benchmarks": {
-        "benchlm_coding": {
-          "rank": 1,
-          "score": 90.8
-        },
-        "benchlm_knowledge": {
-          "rank": 1,
-          "score": 95.2
-        },
-        "benchlm_math": {
-          "rank": 10,
-          "score": 90
-        },
-        "benchlm_reasoning": {
-          "rank": 9,
-          "score": 82.3
-        }
-      }
-    },
-    {
       "model": "gpt-6-2-astra",
       "top_appearances": 4,
       "borda_points": 23,
@@ -182,7 +159,7 @@
     {
       "model": "claude-opus-5-5",
       "top_appearances": 4,
-      "borda_points": 19,
+      "borda_points": 18,
       "benchmarks": {
         "benchlm_coding": {
           "rank": 6,
@@ -193,7 +170,7 @@
           "score": 86.1
         },
         "benchlm_math": {
-          "rank": 6,
+          "rank": 7,
           "score": 92
         },
         "benchlm_reasoning": {
@@ -218,6 +195,25 @@
         "benchlm_multimodalGrounded": {
           "rank": 3,
           "score": 91.6
+        }
+      }
+    },
+    {
+      "model": "claude-fable-5-1",
+      "top_appearances": 3,
+      "borda_points": 22,
+      "benchmarks": {
+        "benchlm_coding": {
+          "rank": 1,
+          "score": 90.8
+        },
+        "benchlm_knowledge": {
+          "rank": 1,
+          "score": 95.2
+        },
+        "benchlm_reasoning": {
+          "rank": 9,
+          "score": 82.3
         }
       }
     },
@@ -296,10 +292,10 @@
     {
       "model": "gemini-4-carbon",
       "top_appearances": 2,
-      "borda_points": 12,
+      "borda_points": 11,
       "benchmarks": {
         "benchlm_math": {
-          "rank": 7,
+          "rank": 8,
           "score": 91.6
         },
         "benchlm_reasoning": {
@@ -311,10 +307,10 @@
     {
       "model": "gpt-6-1-terra",
       "top_appearances": 2,
-      "borda_points": 12,
+      "borda_points": 11,
       "benchmarks": {
         "benchlm_math": {
-          "rank": 8,
+          "rank": 9,
           "score": 91.4
         },
         "benchlm_multimodalGrounded": {
@@ -467,13 +463,13 @@
       }
     },
     {
-      "model": "gemini-4-neon",
+      "model": "gpt-6-2-sol",
       "top_appearances": 1,
       "borda_points": 6,
       "benchmarks": {
         "benchlm_math": {
           "rank": 5,
-          "score": 92.5
+          "score": 92.9
         }
       }
     },
@@ -489,7 +485,7 @@
       }
     },
     {
-      "model": "openai/gpt-6-luna-20260922",
+      "model": "anthropic/claude-opus-5.5-20260921",
       "top_appearances": 1,
       "borda_points": 6,
       "benchmarks": {
@@ -522,6 +518,17 @@
       }
     },
     {
+      "model": "gemini-4-neon",
+      "top_appearances": 1,
+      "borda_points": 5,
+      "benchmarks": {
+        "benchlm_math": {
+          "rank": 6,
+          "score": 92.5
+        }
+      }
+    },
+    {
       "model": "glm-5",
       "top_appearances": 1,
       "borda_points": 5,
@@ -533,7 +540,7 @@
       }
     },
     {
-      "model": "anthropic/claude-opus-5.5-20260921",
+      "model": "openai/gpt-6-luna-20260922",
       "top_appearances": 1,
       "borda_points": 5,
       "benchmarks": {
@@ -687,17 +694,6 @@
       }
     },
     {
-      "model": "gpt-6-sol",
-      "top_appearances": 1,
-      "borda_points": 2,
-      "benchmarks": {
-        "benchlm_math": {
-          "rank": 9,
-          "score": 90.2
-        }
-      }
-    },
-    {
       "model": "qwen3-5-122b-a10b",
       "top_appearances": 1,
       "borda_points": 2,
@@ -709,7 +705,7 @@
       }
     },
     {
-      "model": "nvidia/nemotron-3-ultra-550b-a55b-20260604",
+      "model": "z-ai/glm-5.3-20260816",
       "top_appearances": 1,
       "borda_points": 2,
       "benchmarks": {
@@ -753,6 +749,17 @@
       }
     },
     {
+      "model": "gpt-6-sol",
+      "top_appearances": 1,
+      "borda_points": 1,
+      "benchmarks": {
+        "benchlm_math": {
+          "rank": 10,
+          "score": 90.2
+        }
+      }
+    },
+    {
       "model": "qwen3-5-27b",
       "top_appearances": 1,
       "borda_points": 1,
@@ -764,7 +771,7 @@
       }
     },
     {
-      "model": "z-ai/glm-5.3-20260816",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b-20260604",
       "top_appearances": 1,
       "borda_points": 1,
       "benchmarks": {
