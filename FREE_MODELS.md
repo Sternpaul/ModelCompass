@@ -6,6 +6,7 @@ A directory of every free model across providers (Nous, OpenRouter, and router a
 
 | Model | Free on | AA Intelligence | AA Coding | Arena Rank |
 |-------|---------|-----------------|-----------|------------|
+| stealth/tinsel-alpha | nous/openrouter | — | — | — |
 | ~recursive/flint-latest:free | openrouter | — | — | — |
 | recursive/flint-v1.1:free | kilo/openrouter | — | — | — |
 | scaledown/toolcall:free | kilo/openrouter | — | — | — |
@@ -22,16 +23,15 @@ A directory of every free model across providers (Nous, OpenRouter, and router a
 | typesafe/jev-router | openrouter | — | — | — |
 | nvidia/switchyard | openrouter | — | — | — |
 | nemotron-3-ultra-550b-a55b:free | bothub/kenari/openrouter/unorouter | — | — | — |
-| gemma-4-31b-it:free | bothub/openrouter/unorouter | — | — | — |
-| recursive/flint-v1.0:free | openrouter | — | — | — |
-| glm-4-6v-flash:free | kenari/openrouter | — | — | — |
-| glm-4-7-flash:free | kenari/openrouter | — | — | — |
-| stealth/glyph-cluster:free | commandcode/openrouter | — | — | — |
-| mimo-v2.6-flash:free | openrouter/tokenharbor | — | — | — |
-| deepseek-v4.1-flash:free | openrouter/tokenharbor | — | — | — |
-| mimo-v2.5:free | openrouter/tokenharbor | — | — | — |
-| deepseek-v4-flash:free | openrouter/tokenharbor/unorouter | — | — | — |
 | glm-4.5-flash:free | openrouter/unorouter | — | — | — |
 | step-3.7-flash:free | openrouter/unorouter | — | — | — |
+| deepseek-v4-flash:free | openrouter/tokenharbor/unorouter | — | — | — |
+| gemma-4-31b-it:free | bothub/openrouter/unorouter | — | — | — |
+| mimo-v2.5:free | openrouter/tokenharbor | — | — | — |
+| mimo-v2.6-flash:free | openrouter/tokenharbor | — | — | — |
+| deepseek-v4.1-flash:free | openrouter/tokenharbor | — | — | — |
+| stealth/glyph-cluster:free | commandcode/openrouter | — | — | — |
+| glm-4-6v-flash:free | kenari/openrouter | — | — | — |
+| glm-4-7-flash:free | kenari/openrouter | — | — | — |
 | upstage/solar-mini-4-5:free | nous | — | — | — |
 | stepfun/step-3.7-flash:free | nous | — | — | — |

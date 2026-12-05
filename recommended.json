@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-04T05:04:17.437372+00:00",
+    "generated_at": "2026-12-05T13:08:57.920747+00:00",
     "description": "Per-benchmark shortlists. No score mixing. Each list is a pure ranking from one source.",
     "benchmarks": {
       "arena_agent": {
@@ -51,12 +51,6 @@
         "model_count": 0,
         "top_n": 0
       },
-      "arena_text": {
-        "source": "https://arena.ai/leaderboard/text",
-        "subdir": "arena",
-        "model_count": 0,
-        "top_n": 0
-      },
       "arena_video-edit": {
         "source": "https://arena.ai/leaderboard/video-edit",
         "subdir": "arena",
@@ -90,7 +84,7 @@
       "benchlm_knowledge": {
         "source": "https://benchlm.ai/data/models.json",
         "subdir": "benchlm",
-        "model_count": 263,
+        "model_count": 264,
         "top_n": 10
       },
       "benchlm_math": {
@@ -126,7 +120,7 @@
       "or_usage_tokens": {
         "source": "https://openrouter.ai/api/frontend/v1/rankings/models",
         "subdir": "openrouter-usage",
-        "model_count": 614,
+        "model_count": 613,
         "top_n": 10
       }
     }
@@ -140,7 +134,6 @@
     "arena_search": [],
     "arena_text-to-image": [],
     "arena_text-to-video": [],
-    "arena_text": [],
     "arena_video-edit": [],
     "arena_vision": [],
     "benchlm_agentic": [
@@ -205,7 +198,7 @@
         "name": "Qwen3.8-27B",
         "creator": "Alibaba",
         "score": 82.6,
-        "category_rank": 86
+        "category_rank": 85
       },
       {
         "model": "ling-3-1-flash",
@@ -270,21 +263,21 @@
         "name": "Grok 3 Mini",
         "creator": "xAI",
         "score": 82.4,
-        "category_rank": 132
+        "category_rank": 133
       },
       {
         "model": "gemini-3-1-pro",
         "name": "Gemini 3.1 Pro",
         "creator": "Google",
         "score": 79.2,
-        "category_rank": 65
+        "category_rank": 66
       },
       {
         "model": "gemini-3-7-flash",
         "name": "Gemini 3.7 Flash",
         "creator": "Google",
         "score": 79.2,
-        "category_rank": 37
+        "category_rank": 38
       }
     ],
     "benchlm_instructionFollowing": [
@@ -293,7 +286,7 @@
         "name": "Grok 4.3",
         "creator": "xAI",
         "score": 97.1,
-        "category_rank": 97
+        "category_rank": 96
       },
       {
         "model": "qwen3-8-max",
@@ -356,7 +349,7 @@
         "name": "GLM-5.1",
         "creator": "Z.AI",
         "score": 93.5,
-        "category_rank": 89
+        "category_rank": 91
       }
     ],
     "benchlm_knowledge": [
@@ -834,62 +827,62 @@
     "or_usage_tokens": [
       {
         "model": "deepseek/deepseek-v4.1-flash-20261017",
-        "tokens": 110944037672795,
-        "requests": 1350845960,
+        "tokens": 106924212723191,
+        "requests": 1343651912,
         "rank": 1
       },
       {
         "model": "tencent/hy4-flash-20261116",
-        "tokens": 16074462921756,
-        "requests": 174521574,
+        "tokens": 13727979712900,
+        "requests": 149120523,
         "rank": 2
       },
       {
         "model": "deepseek/deepseek-v4.1-flash-20260910",
-        "tokens": 13308952080044,
-        "requests": 500098785,
+        "tokens": 13369916422122,
+        "requests": 508451265,
         "rank": 3
       },
       {
         "model": "z-ai/glm-5.3-flash-20260826",
-        "tokens": 11719904151389,
-        "requests": 459276534,
+        "tokens": 12206729994325,
+        "requests": 475556118,
         "rank": 4
       },
       {
         "model": "anthropic/claude-opus-5.5-20260921",
-        "tokens": 7843792019118,
-        "requests": 66396527,
+        "tokens": 8195832023678,
+        "requests": 68517742,
         "rank": 5
       },
       {
         "model": "openai/gpt-6-luna-20260922",
-        "tokens": 7201181559463,
-        "requests": 614099717,
+        "tokens": 7332681817520,
+        "requests": 628661125,
         "rank": 6
       },
       {
         "model": "minimax/minimax-m3.1-flash-20261019",
-        "tokens": 4863278031073,
-        "requests": 66427836,
+        "tokens": 4796298246880,
+        "requests": 65597585,
         "rank": 7
       },
       {
-        "model": "google/gemini-4-neon-20261118",
-        "tokens": 4540786962036,
-        "requests": 39822222,
+        "model": "moonshotai/kimi-k3.1-pro-20261023",
+        "tokens": 4756571317601,
+        "requests": 58844708,
         "rank": 8
       },
       {
         "model": "nvidia/nemotron-3-ultra-550b-a55b-20260604",
-        "tokens": 4504105765927,
-        "requests": 54176076,
+        "tokens": 4636247937614,
+        "requests": 55349993,
         "rank": 9
       },
       {
-        "model": "moonshotai/kimi-k3.1-pro-20261023",
-        "tokens": 4494214223344,
-        "requests": 59812345,
+        "model": "google/gemini-4-neon-20261118",
+        "tokens": 4612670594041,
+        "requests": 40964852,
         "rank": 10
       }
     ]
