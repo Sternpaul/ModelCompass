@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-05T13:08:57.920747+00:00",
+    "generated_at": "2026-12-06T04:27:51.084667+00:00",
     "description": "Per-benchmark shortlists. No score mixing. Each list is a pure ranking from one source.",
     "benchmarks": {
       "arena_agent": {
@@ -120,7 +120,7 @@
       "or_usage_tokens": {
         "source": "https://openrouter.ai/api/frontend/v1/rankings/models",
         "subdir": "openrouter-usage",
-        "model_count": 613,
+        "model_count": 614,
         "top_n": 10
       }
     }
@@ -827,62 +827,62 @@
     "or_usage_tokens": [
       {
         "model": "deepseek/deepseek-v4.1-flash-20261017",
-        "tokens": 106924212723191,
-        "requests": 1343651912,
+        "tokens": 97395942493843,
+        "requests": 1295966614,
         "rank": 1
       },
       {
-        "model": "tencent/hy4-flash-20261116",
-        "tokens": 13727979712900,
-        "requests": 149120523,
+        "model": "deepseek/deepseek-v4.1-flash-20260910",
+        "tokens": 13409686548487,
+        "requests": 518495397,
         "rank": 2
       },
       {
-        "model": "deepseek/deepseek-v4.1-flash-20260910",
-        "tokens": 13369916422122,
-        "requests": 508451265,
+        "model": "z-ai/glm-5.3-flash-20260826",
+        "tokens": 12324714939366,
+        "requests": 484894802,
         "rank": 3
       },
       {
-        "model": "z-ai/glm-5.3-flash-20260826",
-        "tokens": 12206729994325,
-        "requests": 475556118,
+        "model": "tencent/hy4-flash-20261116",
+        "tokens": 12150215802317,
+        "requests": 125774018,
         "rank": 4
       },
       {
         "model": "anthropic/claude-opus-5.5-20260921",
-        "tokens": 8195832023678,
-        "requests": 68517742,
+        "tokens": 8668229950038,
+        "requests": 70617274,
         "rank": 5
       },
       {
         "model": "openai/gpt-6-luna-20260922",
-        "tokens": 7332681817520,
-        "requests": 628661125,
+        "tokens": 7422175033553,
+        "requests": 639455513,
         "rank": 6
       },
       {
-        "model": "minimax/minimax-m3.1-flash-20261019",
-        "tokens": 4796298246880,
-        "requests": 65597585,
+        "model": "moonshotai/kimi-k3.1-pro-20261023",
+        "tokens": 4851015295185,
+        "requests": 58021238,
         "rank": 7
       },
       {
-        "model": "moonshotai/kimi-k3.1-pro-20261023",
-        "tokens": 4756571317601,
-        "requests": 58844708,
+        "model": "minimax/minimax-m3.1-flash-20261019",
+        "tokens": 4705101059847,
+        "requests": 62026613,
         "rank": 8
       },
       {
         "model": "nvidia/nemotron-3-ultra-550b-a55b-20260604",
-        "tokens": 4636247937614,
-        "requests": 55349993,
+        "tokens": 4683607647931,
+        "requests": 55722272,
         "rank": 9
       },
       {
-        "model": "google/gemini-4-neon-20261118",
-        "tokens": 4612670594041,
-        "requests": 40964852,
+        "model": "z-ai/glm-5.3-20260816",
+        "tokens": 4016506484121,
+        "requests": 88730332,
         "rank": 10
       }
     ]
