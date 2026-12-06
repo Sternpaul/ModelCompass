@@ -75,7 +75,7 @@ _Factual knowledge category score._
 | 6 | `muse-spark-1-1` | 87.300 |
 | 7 | `claude-opus-5-5` | 86.100 |
 | 8 | `claude-fable` | 85.600 |
-| 9 | `gpt-6-astra` | 85.400 |
+| 9 | `gpt-6-astra` | 85.500 |
 | 10 | `gpt-6-2-astra` | 84.900 |
 
 ## Math
