@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-08T15:19:50.094481+00:00",
+    "generated_at": "2026-12-09T17:46:02.016752+00:00",
     "description": "Per-benchmark shortlists. No score mixing. Each list is a pure ranking from one source.",
     "benchmarks": {
       "arena_agent": {
@@ -84,7 +84,7 @@
       "benchlm_knowledge": {
         "source": "https://benchlm.ai/data/models.json",
         "subdir": "benchlm",
-        "model_count": 266,
+        "model_count": 267,
         "top_n": 10
       },
       "benchlm_math": {
@@ -120,7 +120,7 @@
       "or_usage_tokens": {
         "source": "https://openrouter.ai/api/frontend/v1/rankings/models",
         "subdir": "openrouter-usage",
-        "model_count": 612,
+        "model_count": 613,
         "top_n": 10
       }
     }
@@ -156,7 +156,7 @@
         "name": "GPT-5.6 Sol",
         "creator": "OpenAI",
         "score": 84.2,
-        "category_rank": 17
+        "category_rank": 18
       },
       {
         "model": "claude-mythos-5",
@@ -214,14 +214,14 @@
         "name": "Claude Fable 5.1",
         "creator": "Anthropic",
         "score": 90.8,
-        "category_rank": 8
+        "category_rank": 10
       },
       {
         "model": "claude-opus-5",
         "name": "Claude Opus 5",
         "creator": "Anthropic",
         "score": 88.9,
-        "category_rank": 18
+        "category_rank": 19
       },
       {
         "model": "claude-fable",
@@ -242,7 +242,7 @@
         "name": "Claude Fable 5.2",
         "creator": "Anthropic",
         "score": 88,
-        "category_rank": 1
+        "category_rank": 2
       },
       {
         "model": "claude-opus-5-5",
@@ -321,7 +321,7 @@
         "name": "GPT-5.2-Codex",
         "creator": "OpenAI",
         "score": 93.8,
-        "category_rank": 73
+        "category_rank": 74
       },
       {
         "model": "deepseek-v4-pro",
@@ -372,7 +372,7 @@
         "name": "Claude Opus 5",
         "creator": "Anthropic",
         "score": 93.7,
-        "category_rank": 18
+        "category_rank": 19
       },
       {
         "model": "claude-mythos-5",
@@ -502,7 +502,7 @@
         "name": "Qwen3.7 Max",
         "creator": "Alibaba",
         "score": 100,
-        "category_rank": 18
+        "category_rank": 17
       },
       {
         "model": "claude-opus-4-5",
@@ -574,21 +574,21 @@
         "name": "Kimi K3.1 Pro",
         "creator": "Moonshot AI",
         "score": 95.2,
-        "category_rank": 17
+        "category_rank": 18
       },
       {
         "model": "gpt-6-1-terra",
         "name": "GPT-6.1 Terra",
         "creator": "OpenAI",
         "score": 91.7,
-        "category_rank": 11
+        "category_rank": 12
       },
       {
         "model": "qwen3-8-max",
         "name": "Qwen3.8 Max",
         "creator": "Alibaba",
         "score": 91.6,
-        "category_rank": 31
+        "category_rank": 26
       },
       {
         "model": "claude-mythos-5",
@@ -602,7 +602,7 @@
         "name": "GPT-5.6 Sol",
         "creator": "OpenAI",
         "score": 89.6,
-        "category_rank": 16
+        "category_rank": 15
       },
       {
         "model": "claude-fable-5-2",
@@ -660,7 +660,7 @@
         "name": "Gemini 4 Carbon",
         "creator": "Google",
         "score": 87.4,
-        "category_rank": 4
+        "category_rank": 5
       },
       {
         "model": "claude-fable-5-2",
@@ -827,62 +827,62 @@
     "or_usage_tokens": [
       {
         "model": "deepseek/deepseek-v4.1-flash-20261017",
-        "tokens": 77805577354471,
-        "requests": 1196658731,
+        "tokens": 72220863762294,
+        "requests": 1185906815,
         "rank": 1
       },
       {
-        "model": "deepseek/deepseek-v4.1-flash-20260910",
-        "tokens": 12982013021136,
-        "requests": 525671871,
+        "model": "z-ai/glm-5.3-flash-20260826",
+        "tokens": 13497580061585,
+        "requests": 496643252,
         "rank": 2
       },
       {
-        "model": "z-ai/glm-5.3-flash-20260826",
-        "tokens": 12624815997904,
-        "requests": 469639876,
+        "model": "deepseek/deepseek-v4.1-flash-20260910",
+        "tokens": 12728345197904,
+        "requests": 516275707,
         "rank": 3
       },
       {
         "model": "anthropic/claude-opus-5.5-20260921",
-        "tokens": 9829043432630,
-        "requests": 76746421,
+        "tokens": 10217852070844,
+        "requests": 79701903,
         "rank": 4
       },
       {
         "model": "tencent/hy4-flash-20261116",
-        "tokens": 8548177842919,
-        "requests": 79037468,
+        "tokens": 8030781611524,
+        "requests": 74374466,
         "rank": 5
       },
       {
         "model": "openai/gpt-6-luna-20260922",
-        "tokens": 7490663915284,
-        "requests": 673692733,
+        "tokens": 7786304821951,
+        "requests": 701562533,
         "rank": 6
       },
       {
         "model": "moonshotai/kimi-k3.1-pro-20261023",
-        "tokens": 4977494759581,
-        "requests": 63812536,
+        "tokens": 5914123961271,
+        "requests": 84153777,
         "rank": 7
       },
       {
-        "model": "minimax/minimax-m3.1-flash-20261019",
-        "tokens": 4641788918695,
-        "requests": 59974301,
+        "model": "nvidia/nemotron-3-ultra-550b-a55b-20260604",
+        "tokens": 4602397154450,
+        "requests": 55570652,
         "rank": 8
       },
       {
-        "model": "nvidia/nemotron-3-ultra-550b-a55b-20260604",
-        "tokens": 4590921947495,
-        "requests": 55135912,
+        "model": "minimax/minimax-m3.1-flash-20261019",
+        "tokens": 4396130425177,
+        "requests": 56705296,
         "rank": 9
       },
       {
-        "model": "z-ai/glm-5.3-20260816",
-        "tokens": 3716718994392,
-        "requests": 86847958,
+        "model": "google/gemini-4-neon-20261118",
+        "tokens": 3552526897297,
+        "requests": 32149630,
         "rank": 10
       }
     ]

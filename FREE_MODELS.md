@@ -6,7 +6,7 @@ A directory of every free model across providers (Nous, OpenRouter, and router a
 
 | Model | Free on | AA Intelligence | AA Coding | Arena Rank |
 |-------|---------|-----------------|-----------|------------|
-| stealth/tinsel-alpha | nous/openrouter | — | — | — |
+| meta/muse-ember-1.1:free | kilo/openrouter | — | — | — |
 | ~recursive/flint-latest:free | openrouter | — | — | — |
 | recursive/flint-v1.1:free | kilo/openrouter | — | — | — |
 | scaledown/toolcall:free | kilo/openrouter | — | — | — |
@@ -21,16 +21,17 @@ A directory of every free model across providers (Nous, OpenRouter, and router a
 | google/gemma-4-31b-it:free | kilo/openrouter | — | — | — |
 | typesafe/jev-router | openrouter | — | — | — |
 | nvidia/switchyard | openrouter | — | — | — |
-| step-3.7-flash:free | openrouter/unorouter | — | — | — |
-| glm-4.5-flash:free | openrouter/unorouter | — | — | — |
-| gemma-4-31b-it:free | bothub/openrouter/unorouter | — | — | — |
-| nemotron-3-ultra-550b-a55b:free | bothub/kenari/openrouter/unorouter | — | — | — |
-| deepseek-v4-flash:free | openrouter/tokenharbor/unorouter | — | — | — |
 | stealth/glyph-cluster:free | commandcode/openrouter | — | — | — |
-| solar-mini-4-5:free | kenari/openrouter | — | — | — |
 | glm-4-7-flash:free | kenari/openrouter | — | — | — |
+| nemotron-3-ultra-550b-a55b:free | bothub/kenari/openrouter/unorouter | — | — | — |
+| solar-mini-4-5:free | kenari/openrouter | — | — | — |
 | glm-4-6v-flash:free | kenari/openrouter | — | — | — |
-| deepseek-v4.1-flash:free | openrouter/tokenharbor | — | — | — |
+| gemma-4-31b-it:free | bothub/openrouter/unorouter | — | — | — |
+| glm-4.5-flash:free | openrouter/unorouter | — | — | — |
+| deepseek-v4-flash:free | openrouter/tokenharbor/unorouter | — | — | — |
+| step-3.7-flash:free | openrouter/unorouter | — | — | — |
 | mimo-v2.5:free | openrouter/tokenharbor | — | — | — |
 | mimo-v2.6-flash:free | openrouter/tokenharbor | — | — | — |
+| deepseek-v4.1-flash:free | openrouter/tokenharbor | — | — | — |
 | upstage/solar-mini-4-5:free | nous | — | — | — |
+| stealth/tinsel-alpha | nous | — | — | — |
