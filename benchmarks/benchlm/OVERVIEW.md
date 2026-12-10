@@ -34,9 +34,9 @@ _Code generation category score._
 | 1 | `claude-fable-5-1` | 90.800 |
 | 2 | `claude-opus-5` | 88.900 |
 | 3 | `claude-fable` | 88.900 |
-| 4 | `claude-sonnet-5-5` | 88 |
-| 5 | `claude-fable-5-2` | 88 |
-| 6 | `claude-opus-5-5` | 88 |
+| 4 | `claude-sonnet-5-5` | 87.900 |
+| 5 | `claude-fable-5-2` | 87.900 |
+| 6 | `claude-opus-5-5` | 87.900 |
 | 7 | `claude-mythos-5` | 87.300 |
 | 8 | `grok-3-mini` | 82.400 |
 | 9 | `gemini-3-1-pro` | 79.200 |
@@ -49,16 +49,16 @@ _Following complex instructions._
 
 | # | Model | Score |
 |---|-------|------:|
-| 1 | `grok-4-3` | 97.100 |
-| 2 | `qwen3-8-max` | 95.500 |
-| 3 | `flint-40b-a2-5b` | 95.500 |
-| 4 | `mai-thinking-1` | 95.500 |
-| 5 | `inkling-small` | 94.100 |
-| 6 | `gpt-5-2-codex` | 93.800 |
-| 7 | `deepseek-v4-pro` | 93.800 |
-| 8 | `minimax-m3` | 93.800 |
-| 9 | `mimo-v2-5-pro` | 93.800 |
-| 10 | `glm-5-1` | 93.500 |
+| 1 | `nemotron-3-ultra` | 97.900 |
+| 2 | `grok-4-3` | 97.100 |
+| 3 | `qwen3-8-max` | 95.700 |
+| 4 | `flint-40b-a2-5b` | 95.700 |
+| 5 | `mai-thinking-1` | 95.700 |
+| 6 | `inkling-small` | 94.200 |
+| 7 | `minimax-m3` | 93.800 |
+| 8 | `mimo-v2-5-pro` | 93.800 |
+| 9 | `gpt-5-2-codex` | 93.300 |
+| 10 | `qwen3-7-max` | 92.800 |
 
 ## Knowledge
 
@@ -68,15 +68,15 @@ _Factual knowledge category score._
 | # | Model | Score |
 |---|-------|------:|
 | 1 | `claude-fable-5-1` | 95.200 |
-| 2 | `claude-fable-5-2` | 94 |
+| 2 | `claude-fable-5-2` | 94.100 |
 | 3 | `claude-opus-5` | 93.700 |
-| 4 | `claude-mythos-5` | 91.200 |
-| 5 | `kimi-3-1-pro` | 90 |
-| 6 | `muse-spark-1-1` | 87.300 |
-| 7 | `claude-opus-5-5` | 86.100 |
-| 8 | `claude-fable` | 85.600 |
-| 9 | `gpt-6-astra` | 85.500 |
-| 10 | `gpt-6-2-astra` | 84.900 |
+| 4 | `claude-mythos-5` | 91.300 |
+| 5 | `kimi-3-1-pro` | 90.100 |
+| 6 | `muse-spark-1-1` | 87.500 |
+| 7 | `claude-opus-5-5` | 86.200 |
+| 8 | `gpt-6-astra` | 85.600 |
+| 9 | `claude-fable` | 85.600 |
+| 10 | `gpt-6-2-astra` | 85 |
 
 ## Math
 
@@ -122,11 +122,11 @@ _Vision+text grounded understanding._
 | # | Model | Score |
 |---|-------|------:|
 | 1 | `kimi-3-1-pro` | 95.200 |
-| 2 | `gpt-6-1-terra` | 91.700 |
-| 3 | `qwen3-8-max` | 91.600 |
-| 4 | `claude-mythos-5` | 90.400 |
+| 2 | `qwen3-8-max` | 91.700 |
+| 3 | `gpt-6-1-terra` | 91.700 |
+| 4 | `claude-mythos-5` | 90.500 |
 | 5 | `gpt-5-6-sol` | 89.600 |
-| 6 | `claude-fable-5-2` | 89.300 |
+| 6 | `claude-fable-5-2` | 89.400 |
 | 7 | `gpt-6-astra` | 87.800 |
 | 8 | `gpt-6-2-astra` | 87.800 |
 | 9 | `gpt-6-1-sol` | 87.800 |
