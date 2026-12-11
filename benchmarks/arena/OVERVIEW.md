@@ -48,6 +48,13 @@ _Human-preference Elo._
 
 _No models yet._
 
+## Text Arena
+
+_Human-preference Elo._
+
+
+_No models yet._
+
 ## Text To Image Arena
 
 _Human-preference Elo._

@@ -20,6 +20,6 @@ _Rank by total tokens processed; requests kept alongside._
 | 5 | `openai/gpt-6-luna-20260922` | — |
 | 6 | `tencent/hy4-flash-20261116` | — |
 | 7 | `moonshotai/kimi-k3.1-pro-20261023` | — |
-| 8 | `nvidia/nemotron-3-ultra-550b-a55b-20260604` | — |
-| 9 | `minimax/minimax-m3.1-flash-20261019` | — |
-| 10 | `anthropic/claude-haiku-5.5-20261007` | — |
+| 8 | `minimax/minimax-m3.1-flash-20261019` | — |
+| 9 | `nvidia/nemotron-3-ultra-550b-a55b-20260604` | — |
+| 10 | `meta/muse-ember-1.1-20261208` | — |
