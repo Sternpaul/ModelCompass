@@ -130,7 +130,7 @@ _Vision+text grounded understanding._
 | 7 | `gpt-6-astra` | 87.800 |
 | 8 | `gpt-6-2-astra` | 87.800 |
 | 9 | `gpt-6-1-sol` | 87.800 |
-| 10 | `gemini-3-8-flash` | 87.800 |
+| 10 | `gpt-6-3-astra` | 87.800 |
 
 ## Reasoning
 

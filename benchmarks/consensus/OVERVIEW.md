@@ -16,11 +16,11 @@ Placement agreement across all benchmarks. A model's rank here is how many top-1
 | 10 | `gpt-5-6-sol` | 3 | 16 | benchlm_agentic, benchlm_multimodalGrounded, deepswe_v1_1 |
 | 11 | `claude-fable` | 3 | 16 | benchlm_agentic, benchlm_coding, benchlm_knowledge |
 | 12 | `gpt-6-1-sol` | 3 | 16 | benchlm_math, benchlm_multimodalGrounded, benchlm_reasoning |
-| 13 | `gemini-3-8-flash` | 3 | 11 | benchlm_multimodalGrounded, deepswe_v1_1 |
-| 14 | `nemotron-3-ultra` | 2 | 14 | benchlm_instructionFollowing, benchlm_multilingual |
-| 15 | `qwen3-7-max` | 2 | 11 | benchlm_instructionFollowing, benchlm_multilingual |
-| 16 | `gemini-4-carbon` | 2 | 11 | benchlm_math, benchlm_reasoning |
-| 17 | `gpt-6-1-terra` | 2 | 10 | benchlm_math, benchlm_multimodalGrounded |
+| 13 | `nemotron-3-ultra` | 2 | 14 | benchlm_instructionFollowing, benchlm_multilingual |
+| 14 | `qwen3-7-max` | 2 | 11 | benchlm_instructionFollowing, benchlm_multilingual |
+| 15 | `gemini-4-carbon` | 2 | 11 | benchlm_math, benchlm_reasoning |
+| 16 | `gpt-6-1-terra` | 2 | 10 | benchlm_math, benchlm_multimodalGrounded |
+| 17 | `gemini-3-8-flash` | 2 | 10 | deepswe_v1_1 |
 | 18 | `deepseek/deepseek-v4.1-flash-20261017` | 1 | 10 | or_usage_tokens |
 | 19 | `grok-4-3` | 1 | 9 | benchlm_instructionFollowing |
 | 20 | `claude-opus-4-5` | 1 | 9 | benchlm_multilingual |

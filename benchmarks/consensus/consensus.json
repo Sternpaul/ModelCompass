@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-11T20:38:47.871484+00:00",
+    "generated_at": "2026-12-12T19:26:07.910530+00:00",
     "method": "borda_count",
     "description": "Placement agreement across benchmarks. No score mixing — counts how many top-10 lists each model appears in.",
     "N": 10
@@ -275,21 +275,6 @@
       }
     },
     {
-      "model": "gemini-3-8-flash",
-      "top_appearances": 3,
-      "borda_points": 11,
-      "benchmarks": {
-        "benchlm_multimodalGrounded": {
-          "rank": 10,
-          "score": 87.8
-        },
-        "deepswe_v1_1": {
-          "rank": 10,
-          "score": null
-        }
-      }
-    },
-    {
       "model": "nemotron-3-ultra",
       "top_appearances": 2,
       "borda_points": 14,
@@ -346,6 +331,17 @@
         "benchlm_multimodalGrounded": {
           "rank": 3,
           "score": 91.7
+        }
+      }
+    },
+    {
+      "model": "gemini-3-8-flash",
+      "top_appearances": 2,
+      "borda_points": 10,
+      "benchmarks": {
+        "deepswe_v1_1": {
+          "rank": 10,
+          "score": null
         }
       }
     },
@@ -548,7 +544,7 @@
       }
     },
     {
-      "model": "tencent/hy4-flash-20261116",
+      "model": "moonshotai/kimi-k3.1-pro-20261023",
       "top_appearances": 1,
       "borda_points": 5,
       "benchmarks": {
@@ -581,7 +577,7 @@
       }
     },
     {
-      "model": "moonshotai/kimi-k3.1-pro-20261023",
+      "model": "meta/muse-ember-1.1-20261208",
       "top_appearances": 1,
       "borda_points": 4,
       "benchmarks": {
@@ -647,7 +643,7 @@
       }
     },
     {
-      "model": "minimax/minimax-m3.1-flash-20261019",
+      "model": "tencent/hy4-flash-20261116",
       "top_appearances": 1,
       "borda_points": 3,
       "benchmarks": {
@@ -702,7 +698,7 @@
       }
     },
     {
-      "model": "nvidia/nemotron-3-ultra-550b-a55b-20260604",
+      "model": "minimax/minimax-m3.1-flash-20261019",
       "top_appearances": 1,
       "borda_points": 2,
       "benchmarks": {
@@ -757,7 +753,18 @@
       }
     },
     {
-      "model": "meta/muse-ember-1.1-20261208",
+      "model": "gpt-6-3-astra",
+      "top_appearances": 1,
+      "borda_points": 1,
+      "benchmarks": {
+        "benchlm_multimodalGrounded": {
+          "rank": 10,
+          "score": 87.8
+        }
+      }
+    },
+    {
+      "model": "nvidia/nemotron-3-ultra-550b-a55b-20260604",
       "top_appearances": 1,
       "borda_points": 1,
       "benchmarks": {
