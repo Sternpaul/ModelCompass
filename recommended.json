@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-12T19:26:07.906988+00:00",
+    "generated_at": "2026-12-13T10:26:50.516020+00:00",
     "description": "Per-benchmark shortlists. No score mixing. Each list is a pure ranking from one source.",
     "benchmarks": {
       "arena_agent": {
@@ -126,7 +126,7 @@
       "or_usage_tokens": {
         "source": "https://openrouter.ai/api/frontend/v1/rankings/models",
         "subdir": "openrouter-usage",
-        "model_count": 622,
+        "model_count": 611,
         "top_n": 10
       }
     }
@@ -293,21 +293,21 @@
         "name": "Nemotron 3 Ultra",
         "creator": "NVIDIA",
         "score": 97.9,
-        "category_rank": 66
+        "category_rank": 67
       },
       {
         "model": "grok-4-3",
         "name": "Grok 4.3",
         "creator": "xAI",
         "score": 97.1,
-        "category_rank": 96
+        "category_rank": 97
       },
       {
         "model": "qwen3-8-max",
         "name": "Qwen3.8 Max",
         "creator": "Alibaba",
         "score": 95.7,
-        "category_rank": 33
+        "category_rank": 34
       },
       {
         "model": "flint-40b-a2-5b",
@@ -328,35 +328,35 @@
         "name": "Inkling-Small",
         "creator": "Thinking Machines Lab",
         "score": 94.2,
-        "category_rank": 78
+        "category_rank": 79
       },
       {
         "model": "minimax-m3",
         "name": "MiniMax M3",
         "creator": "MiniMax",
         "score": 93.8,
-        "category_rank": 70
+        "category_rank": 71
       },
       {
         "model": "mimo-v2-5-pro",
         "name": "MiMo-V2.5-Pro",
         "creator": "Xiaomi",
         "score": 93.8,
-        "category_rank": 53
+        "category_rank": 54
       },
       {
         "model": "gpt-5-2-codex",
         "name": "GPT-5.2-Codex",
         "creator": "OpenAI",
         "score": 93.3,
-        "category_rank": 74
+        "category_rank": 75
       },
       {
         "model": "qwen3-7-max",
         "name": "Qwen3.7 Max",
         "creator": "Alibaba",
         "score": 92.8,
-        "category_rank": 55
+        "category_rank": 56
       }
     ],
     "benchlm_knowledge": [
@@ -588,7 +588,7 @@
         "name": "Qwen3.8 Max",
         "creator": "Alibaba",
         "score": 91.7,
-        "category_rank": 30
+        "category_rank": 32
       },
       {
         "model": "gpt-6-1-terra",
@@ -834,62 +834,62 @@
     "or_usage_tokens": [
       {
         "model": "deepseek/deepseek-v4.1-flash-20261017",
-        "tokens": 73226116322303,
-        "requests": 1292317390,
+        "tokens": 79350853614395,
+        "requests": 1365314386,
         "rank": 1
       },
       {
         "model": "z-ai/glm-5.3-flash-20260826",
-        "tokens": 14259880169863,
-        "requests": 521139677,
+        "tokens": 14373860219136,
+        "requests": 509433594,
         "rank": 2
       },
       {
         "model": "deepseek/deepseek-v4.1-flash-20260910",
-        "tokens": 12716353759037,
-        "requests": 489736975,
+        "tokens": 12630684771572,
+        "requests": 482515270,
         "rank": 3
       },
       {
         "model": "anthropic/claude-opus-5.5-20260921",
-        "tokens": 11615546224562,
-        "requests": 92535224,
+        "tokens": 11851871806274,
+        "requests": 95161628,
         "rank": 4
       },
       {
-        "model": "openai/gpt-6-luna-20260922",
-        "tokens": 8093367209978,
-        "requests": 728235856,
+        "model": "meta/muse-ember-1.1-20261208",
+        "tokens": 11028350908459,
+        "requests": 171979661,
         "rank": 5
       },
       {
         "model": "moonshotai/kimi-k3.1-pro-20261023",
-        "tokens": 7588617413381,
-        "requests": 125793552,
+        "tokens": 8430838210043,
+        "requests": 133913657,
         "rank": 6
       },
       {
-        "model": "meta/muse-ember-1.1-20261208",
-        "tokens": 7496932312874,
-        "requests": 112640543,
+        "model": "openai/gpt-6-luna-20260922",
+        "tokens": 8225513575937,
+        "requests": 725611298,
         "rank": 7
       },
       {
         "model": "tencent/hy4-flash-20261116",
-        "tokens": 7403801704234,
-        "requests": 69345967,
+        "tokens": 7318944243180,
+        "requests": 69328521,
         "rank": 8
       },
       {
         "model": "minimax/minimax-m3.1-flash-20261019",
-        "tokens": 4474535077889,
-        "requests": 57639519,
+        "tokens": 4425168474711,
+        "requests": 58513721,
         "rank": 9
       },
       {
         "model": "nvidia/nemotron-3-ultra-550b-a55b-20260604",
-        "tokens": 4229422865648,
-        "requests": 53525922,
+        "tokens": 3995197774347,
+        "requests": 51844622,
         "rank": 10
       }
     ]
