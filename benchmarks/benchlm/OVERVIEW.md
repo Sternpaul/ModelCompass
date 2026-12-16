@@ -88,13 +88,13 @@ _Quantitative reasoning category score._
 | 1 | `claude-fable-5-2` | 93.800 |
 | 2 | `gpt-6-2-astra` | 93.800 |
 | 3 | `gpt-6-1-sol` | 93.800 |
-| 4 | `gpt-6-astra` | 93.400 |
-| 5 | `gpt-6-2-sol` | 92.900 |
-| 6 | `gemini-4-neon` | 92.500 |
-| 7 | `claude-opus-5-5` | 92 |
-| 8 | `gemini-4-carbon` | 91.600 |
-| 9 | `gpt-6-1-terra` | 91.400 |
-| 10 | `gpt-6-sol` | 90.200 |
+| 4 | `gpt-6-3-astra` | 93.800 |
+| 5 | `gpt-6-astra` | 93.400 |
+| 6 | `gpt-6-2-sol` | 92.900 |
+| 7 | `gemini-4-neon` | 92.500 |
+| 8 | `claude-opus-5-5` | 92 |
+| 9 | `gemini-4-carbon` | 91.600 |
+| 10 | `gpt-6-1-terra` | 91.400 |
 
 ## Multilingual
 
