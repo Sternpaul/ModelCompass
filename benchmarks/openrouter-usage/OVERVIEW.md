@@ -17,9 +17,9 @@ _Rank by total tokens processed; requests kept alongside._
 | 2 | `meta/muse-ember-1.1-20261208` | — |
 | 3 | `z-ai/glm-5.3-flash-20260826` | — |
 | 4 | `deepseek/deepseek-v4.1-flash-20260910` | — |
-| 5 | `anthropic/claude-opus-5.5-20260921` | — |
-| 6 | `openai/gpt-6-luna-20260922` | — |
-| 7 | `moonshotai/kimi-k3.1-pro-20261023` | — |
-| 8 | `tencent/hy4-flash-20261116` | — |
-| 9 | `minimax/minimax-m3.1-flash-20261019` | — |
-| 10 | `amazon/ergo-1.0-20261201` | — |
+| 5 | `deepseek/deepseek-v4.1-flash-20261214` | — |
+| 6 | `anthropic/claude-opus-5.5-20260921` | — |
+| 7 | `openai/gpt-6-luna-20260922` | — |
+| 8 | `moonshotai/kimi-k3.1-pro-20261023` | — |
+| 9 | `tencent/hy4-flash-20261116` | — |
+| 10 | `minimax/minimax-m3.1-flash-20261019` | — |

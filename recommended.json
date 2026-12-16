@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-16T00:09:26.555110+00:00",
+    "generated_at": "2026-12-16T15:14:19.155771+00:00",
     "description": "Per-benchmark shortlists. No score mixing. Each list is a pure ranking from one source.",
     "benchmarks": {
       "arena_agent": {
@@ -126,7 +126,7 @@
       "or_usage_tokens": {
         "source": "https://openrouter.ai/api/frontend/v1/rankings/models",
         "subdir": "openrouter-usage",
-        "model_count": 614,
+        "model_count": 621,
         "top_n": 10
       }
     }
@@ -163,7 +163,7 @@
         "name": "GPT-5.6 Sol",
         "creator": "OpenAI",
         "score": 84.2,
-        "category_rank": 19
+        "category_rank": 20
       },
       {
         "model": "claude-mythos-5",
@@ -270,21 +270,21 @@
         "name": "Grok 3 Mini",
         "creator": "xAI",
         "score": 82.4,
-        "category_rank": 136
+        "category_rank": 137
       },
       {
         "model": "gemini-3-1-pro",
         "name": "Gemini 3.1 Pro",
         "creator": "Google",
         "score": 79.2,
-        "category_rank": 71
+        "category_rank": 72
       },
       {
         "model": "gemini-3-7-flash",
         "name": "Gemini 3.7 Flash",
         "creator": "Google",
         "score": 79.2,
-        "category_rank": 43
+        "category_rank": 44
       }
     ],
     "benchlm_instructionFollowing": [
@@ -300,14 +300,14 @@
         "name": "Grok 4.3",
         "creator": "xAI",
         "score": 97.1,
-        "category_rank": 98
+        "category_rank": 97
       },
       {
         "model": "qwen3-8-max",
         "name": "Qwen3.8 Max",
         "creator": "Alibaba",
         "score": 95.7,
-        "category_rank": 34
+        "category_rank": 33
       },
       {
         "model": "flint-40b-a2-5b",
@@ -516,7 +516,7 @@
         "name": "Claude Opus 4.5",
         "creator": "Anthropic",
         "score": 96.5,
-        "category_rank": 27
+        "category_rank": 26
       },
       {
         "model": "qwen3-7-plus",
@@ -588,14 +588,14 @@
         "name": "Qwen3.8 Max",
         "creator": "Alibaba",
         "score": 91.7,
-        "category_rank": 33
+        "category_rank": 32
       },
       {
         "model": "gpt-6-1-terra",
         "name": "GPT-6.1 Terra",
         "creator": "OpenAI",
         "score": 91.7,
-        "category_rank": 12
+        "category_rank": 13
       },
       {
         "model": "claude-mythos-5",
@@ -834,62 +834,62 @@
     "or_usage_tokens": [
       {
         "model": "deepseek/deepseek-v4.1-flash-20261017",
-        "tokens": 86152887619489,
-        "requests": 1483244804,
+        "tokens": 84680769586029,
+        "requests": 1484736019,
         "rank": 1
       },
       {
         "model": "meta/muse-ember-1.1-20261208",
-        "tokens": 18230405554919,
-        "requests": 317182106,
+        "tokens": 22584300274139,
+        "requests": 422462047,
         "rank": 2
       },
       {
         "model": "z-ai/glm-5.3-flash-20260826",
-        "tokens": 14285903165006,
-        "requests": 466788625,
+        "tokens": 13521950814731,
+        "requests": 433227340,
         "rank": 3
       },
       {
         "model": "deepseek/deepseek-v4.1-flash-20260910",
-        "tokens": 12430938215799,
-        "requests": 469902252,
+        "tokens": 12400514347022,
+        "requests": 473702760,
         "rank": 4
       },
       {
-        "model": "anthropic/claude-opus-5.5-20260921",
-        "tokens": 11153222028380,
-        "requests": 93018303,
+        "model": "deepseek/deepseek-v4.1-flash-20261214",
+        "tokens": 12398653501252,
+        "requests": 110035828,
         "rank": 5
       },
       {
-        "model": "openai/gpt-6-luna-20260922",
-        "tokens": 8720907283914,
-        "requests": 720905056,
+        "model": "anthropic/claude-opus-5.5-20260921",
+        "tokens": 10897007489864,
+        "requests": 91786440,
         "rank": 6
       },
       {
-        "model": "moonshotai/kimi-k3.1-pro-20261023",
-        "tokens": 8307746011466,
-        "requests": 135533604,
+        "model": "openai/gpt-6-luna-20260922",
+        "tokens": 8746541325465,
+        "requests": 723295452,
         "rank": 7
       },
       {
-        "model": "tencent/hy4-flash-20261116",
-        "tokens": 7096914408308,
-        "requests": 68804212,
+        "model": "moonshotai/kimi-k3.1-pro-20261023",
+        "tokens": 7535048253535,
+        "requests": 117910341,
         "rank": 8
       },
       {
-        "model": "minimax/minimax-m3.1-flash-20261019",
-        "tokens": 4144514282485,
-        "requests": 57458501,
+        "model": "tencent/hy4-flash-20261116",
+        "tokens": 6890649948253,
+        "requests": 69317324,
         "rank": 9
       },
       {
-        "model": "amazon/ergo-1.0-20261201",
-        "tokens": 3665067688057,
-        "requests": 24830911,
+        "model": "minimax/minimax-m3.1-flash-20261019",
+        "tokens": 4011803555118,
+        "requests": 56963116,
         "rank": 10
       }
     ]
