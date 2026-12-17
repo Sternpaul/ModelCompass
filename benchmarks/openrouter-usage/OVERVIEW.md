@@ -14,12 +14,12 @@ _Rank by total tokens processed; requests kept alongside._
 | # | Model | Score |
 |---|-------|------:|
 | 1 | `deepseek/deepseek-v4.1-flash-20261017` | — |
-| 2 | `meta/muse-ember-1.1-20261208` | — |
-| 3 | `z-ai/glm-5.3-flash-20260826` | — |
+| 2 | `deepseek/deepseek-v4.1-flash-20261214` | — |
+| 3 | `meta/muse-ember-1.1-20261208` | — |
 | 4 | `deepseek/deepseek-v4.1-flash-20260910` | — |
-| 5 | `deepseek/deepseek-v4.1-flash-20261214` | — |
+| 5 | `z-ai/glm-5.3-flash-20260826` | — |
 | 6 | `anthropic/claude-opus-5.5-20260921` | — |
 | 7 | `openai/gpt-6-luna-20260922` | — |
 | 8 | `moonshotai/kimi-k3.1-pro-20261023` | — |
 | 9 | `tencent/hy4-flash-20261116` | — |
-| 10 | `minimax/minimax-m3.1-flash-20261019` | — |
+| 10 | `typesafe/jev-1.13-20260917` | — |

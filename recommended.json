@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-16T15:14:19.155771+00:00",
+    "generated_at": "2026-12-17T10:52:39.994511+00:00",
     "description": "Per-benchmark shortlists. No score mixing. Each list is a pure ranking from one source.",
     "benchmarks": {
       "arena_agent": {
@@ -126,7 +126,7 @@
       "or_usage_tokens": {
         "source": "https://openrouter.ai/api/frontend/v1/rankings/models",
         "subdir": "openrouter-usage",
-        "model_count": 621,
+        "model_count": 626,
         "top_n": 10
       }
     }
@@ -581,14 +581,14 @@
         "name": "Kimi K3.1 Pro",
         "creator": "Moonshot AI",
         "score": 95.2,
-        "category_rank": 18
+        "category_rank": 17
       },
       {
         "model": "qwen3-8-max",
         "name": "Qwen3.8 Max",
         "creator": "Alibaba",
         "score": 91.7,
-        "category_rank": 32
+        "category_rank": 31
       },
       {
         "model": "gpt-6-1-terra",
@@ -834,62 +834,62 @@
     "or_usage_tokens": [
       {
         "model": "deepseek/deepseek-v4.1-flash-20261017",
-        "tokens": 84680769586029,
-        "requests": 1484736019,
+        "tokens": 79594507794047,
+        "requests": 1422479268,
         "rank": 1
       },
       {
-        "model": "meta/muse-ember-1.1-20261208",
-        "tokens": 22584300274139,
-        "requests": 422462047,
+        "model": "deepseek/deepseek-v4.1-flash-20261214",
+        "tokens": 34856662599368,
+        "requests": 310257216,
         "rank": 2
       },
       {
-        "model": "z-ai/glm-5.3-flash-20260826",
-        "tokens": 13521950814731,
-        "requests": 433227340,
+        "model": "meta/muse-ember-1.1-20261208",
+        "tokens": 22762935451194,
+        "requests": 426545107,
         "rank": 3
       },
       {
         "model": "deepseek/deepseek-v4.1-flash-20260910",
-        "tokens": 12400514347022,
-        "requests": 473702760,
+        "tokens": 12298994990399,
+        "requests": 473783661,
         "rank": 4
       },
       {
-        "model": "deepseek/deepseek-v4.1-flash-20261214",
-        "tokens": 12398653501252,
-        "requests": 110035828,
+        "model": "z-ai/glm-5.3-flash-20260826",
+        "tokens": 12224306120684,
+        "requests": 387944636,
         "rank": 5
       },
       {
         "model": "anthropic/claude-opus-5.5-20260921",
-        "tokens": 10897007489864,
-        "requests": 91786440,
+        "tokens": 10254822293267,
+        "requests": 87493511,
         "rank": 6
       },
       {
         "model": "openai/gpt-6-luna-20260922",
-        "tokens": 8746541325465,
-        "requests": 723295452,
+        "tokens": 8882234594178,
+        "requests": 735867318,
         "rank": 7
       },
       {
         "model": "moonshotai/kimi-k3.1-pro-20261023",
-        "tokens": 7535048253535,
-        "requests": 117910341,
+        "tokens": 6631761693393,
+        "requests": 105486444,
         "rank": 8
       },
       {
         "model": "tencent/hy4-flash-20261116",
-        "tokens": 6890649948253,
-        "requests": 69317324,
+        "tokens": 6571986168279,
+        "requests": 68004069,
         "rank": 9
       },
       {
-        "model": "minimax/minimax-m3.1-flash-20261019",
-        "tokens": 4011803555118,
-        "requests": 56963116,
+        "model": "typesafe/jev-1.13-20260917",
+        "tokens": 4349203721751,
+        "requests": 1117062730,
         "rank": 10
       }
     ]
