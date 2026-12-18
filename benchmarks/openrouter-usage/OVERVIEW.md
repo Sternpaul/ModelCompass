@@ -20,6 +20,6 @@ _Rank by total tokens processed; requests kept alongside._
 | 5 | `z-ai/glm-5.3-flash-20260826` | — |
 | 6 | `anthropic/claude-opus-5.5-20260921` | — |
 | 7 | `openai/gpt-6-luna-20260922` | — |
-| 8 | `moonshotai/kimi-k3.1-pro-20261023` | — |
-| 9 | `tencent/hy4-flash-20261116` | — |
+| 8 | `tencent/hy4-flash-20261116` | — |
+| 9 | `moonshotai/kimi-k3.1-pro-20261023` | — |
 | 10 | `typesafe/jev-1.13-20260917` | — |

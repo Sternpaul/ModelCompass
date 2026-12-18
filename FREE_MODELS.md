@@ -7,7 +7,7 @@ A directory of every free model across providers (Nous, OpenRouter, and router a
 | Model | Free on | AA Intelligence | AA Coding | Arena Rank |
 |-------|---------|-----------------|-----------|------------|
 | scaledown/toolcall-fast:free | kilo/openrouter | — | — | — |
-| ~recursive/flint-latest:free | openrouter | — | — | — |
+| ~recursive/flint-latest:free | kilo/openrouter | — | — | — |
 | recursive/flint-v1.1:free | kilo/openrouter | — | — | — |
 | scaledown/toolcall:free | kilo/openrouter | — | — | — |
 | liquid/lfm-3-1.7b:free | openrouter | — | — | — |
@@ -22,18 +22,18 @@ A directory of every free model across providers (Nous, OpenRouter, and router a
 | google/gemma-4-31b-it:free | openrouter | — | — | — |
 | typesafe/jev-router | openrouter | — | — | — |
 | nvidia/switchyard | openrouter | — | — | — |
-| nemotron-3-ultra-550b-a55b:free | bothub/kenari/openrouter/unorouter | — | — | — |
-| gemma-4-31b-it:free | bothub/openrouter/unorouter | — | — | — |
-| step-3.7-flash:free | openrouter/unorouter | — | — | — |
-| glm-4.5-flash:free | openrouter/unorouter | — | — | — |
-| deepseek-v4-flash:free | openrouter/tokenharbor/unorouter | — | — | — |
 | stealth/glyph-cluster:free | commandcode/openrouter | — | — | — |
-| solar-mini-4-5:free | kenari/openrouter | — | — | — |
-| nemotron-3-5-lightning:free | kenari/openrouter | — | — | — |
-| glm-4-7-flash:free | kenari/openrouter | — | — | — |
-| nemotron-3-nano-omni-30b-a3b-reasoning:free | kenari/openrouter | — | — | — |
-| glm-4-6v-flash:free | kenari/openrouter | — | — | — |
+| deepseek-v4-flash:free | openrouter/tokenharbor/unorouter | — | — | — |
+| deepseek-v4.1-flash:free | openrouter/tokenharbor | — | — | — |
 | mimo-v2.5:free | openrouter/tokenharbor | — | — | — |
 | mimo-v2.6-flash:free | openrouter/tokenharbor | — | — | — |
-| deepseek-v4.1-flash:free | openrouter/tokenharbor | — | — | — |
+| nemotron-3-5-lightning:free | kenari/openrouter | — | — | — |
+| glm-4-7-flash:free | kenari/openrouter | — | — | — |
+| glm-4-6v-flash:free | kenari/openrouter | — | — | — |
+| solar-mini-4-5:free | kenari/openrouter | — | — | — |
+| nemotron-3-ultra-550b-a55b:free | bothub/kenari/openrouter/unorouter | — | — | — |
+| nemotron-3-nano-omni-30b-a3b-reasoning:free | kenari/openrouter | — | — | — |
+| glm-4.5-flash:free | openrouter/unorouter | — | — | — |
+| step-3.7-flash:free | openrouter/unorouter | — | — | — |
+| gemma-4-31b-it:free | bothub/openrouter/unorouter | — | — | — |
 | upstage/solar-mini-4-5:free | nous | — | — | — |
