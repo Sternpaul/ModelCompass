@@ -13,8 +13,8 @@ _Rank by total tokens processed; requests kept alongside._
 
 | # | Model | Score |
 |---|-------|------:|
-| 1 | `deepseek/deepseek-v4.1-flash-20261017` | — |
-| 2 | `deepseek/deepseek-v4.1-flash-20261214` | — |
+| 1 | `deepseek/deepseek-v4.1-flash-20261214` | — |
+| 2 | `deepseek/deepseek-v4.1-flash-20261017` | — |
 | 3 | `meta/muse-ember-1.1-20261208` | — |
 | 4 | `deepseek/deepseek-v4.1-flash-20260910` | — |
 | 5 | `z-ai/glm-5.3-flash-20260826` | — |

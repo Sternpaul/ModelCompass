@@ -87,8 +87,8 @@ _Quantitative reasoning category score._
 |---|-------|------:|
 | 1 | `claude-fable-5-2` | 93.800 |
 | 2 | `gpt-6-2-astra` | 93.800 |
-| 3 | `gpt-6-1-sol` | 93.800 |
-| 4 | `gpt-6-3-astra` | 93.800 |
+| 3 | `gpt-6-3-astra` | 93.800 |
+| 4 | `gpt-6-1-sol` | 93.800 |
 | 5 | `gpt-6-astra` | 93.400 |
 | 6 | `gpt-6-2-sol` | 92.900 |
 | 7 | `gemini-4-neon` | 92.500 |
@@ -129,8 +129,8 @@ _Vision+text grounded understanding._
 | 6 | `claude-fable-5-2` | 89.400 |
 | 7 | `gpt-6-astra` | 87.800 |
 | 8 | `gpt-6-2-astra` | 87.800 |
-| 9 | `gpt-6-1-sol` | 87.800 |
-| 10 | `gpt-6-3-astra` | 87.800 |
+| 9 | `gpt-6-3-astra` | 87.800 |
+| 10 | `gpt-6-1-sol` | 87.800 |
 
 ## Reasoning
 
@@ -140,12 +140,12 @@ _Logical reasoning category score._
 | # | Model | Score |
 |---|-------|------:|
 | 1 | `gpt-6-2-astra` | 91.400 |
-| 2 | `gpt-6-astra` | 89.400 |
-| 3 | `gemini-4-carbon` | 87.400 |
-| 4 | `claude-fable-5-2` | 86.800 |
-| 5 | `gpt-6-1-sol` | 86.600 |
-| 6 | `claude-opus-5-5` | 83.200 |
-| 7 | `sakana-fugu-ultra` | 82.800 |
-| 8 | `gemini-4-argon` | 82.600 |
-| 9 | `claude-fable-5-1` | 82.300 |
-| 10 | `kimi-3-1-pro` | 81.600 |
+| 2 | `gpt-6-3-astra` | 91.400 |
+| 3 | `gpt-6-astra` | 89.400 |
+| 4 | `gemini-4-carbon` | 87.400 |
+| 5 | `claude-fable-5-2` | 86.800 |
+| 6 | `gpt-6-1-sol` | 86.600 |
+| 7 | `claude-opus-5-5` | 83.200 |
+| 8 | `sakana-fugu-ultra` | 82.800 |
+| 9 | `gemini-4-argon` | 82.600 |
+| 10 | `claude-fable-5-1` | 82.300 |
