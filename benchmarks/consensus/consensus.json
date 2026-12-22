@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-21T11:39:42.832477+00:00",
+    "generated_at": "2026-12-22T11:15:25.884025+00:00",
     "method": "borda_count",
     "description": "Placement agreement across benchmarks. No score mixing — counts how many top-10 lists each model appears in.",
     "N": 10
@@ -9,7 +9,7 @@
     {
       "model": "gpt-6-astra",
       "top_appearances": 9,
-      "borda_points": 57,
+      "borda_points": 56,
       "benchmarks": {
         "benchlm_agentic": {
           "rank": 1,
@@ -20,7 +20,7 @@
           "score": 85.6
         },
         "benchlm_math": {
-          "rank": 5,
+          "rank": 6,
           "score": 93.4
         },
         "benchlm_multimodalGrounded": {
@@ -136,7 +136,7 @@
     {
       "model": "claude-opus-5-5",
       "top_appearances": 4,
-      "borda_points": 16,
+      "borda_points": 15,
       "benchmarks": {
         "benchlm_coding": {
           "rank": 6,
@@ -147,7 +147,7 @@
           "score": 86.2
         },
         "benchlm_math": {
-          "rank": 8,
+          "rank": 9,
           "score": 92
         },
         "benchlm_reasoning": {
@@ -333,30 +333,15 @@
     {
       "model": "gemini-4-carbon",
       "top_appearances": 2,
-      "borda_points": 9,
+      "borda_points": 8,
       "benchmarks": {
         "benchlm_math": {
-          "rank": 9,
+          "rank": 10,
           "score": 91.6
         },
         "benchlm_reasoning": {
           "rank": 4,
           "score": 87.4
-        }
-      }
-    },
-    {
-      "model": "gpt-6-1-terra",
-      "top_appearances": 2,
-      "borda_points": 9,
-      "benchmarks": {
-        "benchlm_math": {
-          "rank": 10,
-          "score": 91.4
-        },
-        "benchlm_multimodalGrounded": {
-          "rank": 3,
-          "score": 91.7
         }
       }
     },
@@ -416,7 +401,18 @@
       }
     },
     {
-      "model": "meta/muse-ember-1.1-20261208",
+      "model": "gpt-6-1-terra",
+      "top_appearances": 1,
+      "borda_points": 8,
+      "benchmarks": {
+        "benchlm_multimodalGrounded": {
+          "rank": 3,
+          "score": 91.7
+        }
+      }
+    },
+    {
+      "model": "deepseek/deepseek-v4.1-flash-20260910",
       "top_appearances": 1,
       "borda_points": 8,
       "benchmarks": {
@@ -460,7 +456,7 @@
       }
     },
     {
-      "model": "deepseek/deepseek-v4.1-flash-20260910",
+      "model": "meta/muse-ember-1.1-20261208",
       "top_appearances": 1,
       "borda_points": 7,
       "benchmarks": {
@@ -482,6 +478,17 @@
       }
     },
     {
+      "model": "gpt-ada",
+      "top_appearances": 1,
+      "borda_points": 6,
+      "benchmarks": {
+        "benchlm_math": {
+          "rank": 5,
+          "score": 93.8
+        }
+      }
+    },
+    {
       "model": "qwen3-5-397b",
       "top_appearances": 1,
       "borda_points": 6,
@@ -493,7 +500,7 @@
       }
     },
     {
-      "model": "z-ai/glm-5.3-flash-20260826",
+      "model": "anthropic/claude-opus-5.5-20260921",
       "top_appearances": 1,
       "borda_points": 6,
       "benchmarks": {
@@ -526,17 +533,6 @@
       }
     },
     {
-      "model": "gpt-6-2-sol",
-      "top_appearances": 1,
-      "borda_points": 5,
-      "benchmarks": {
-        "benchlm_math": {
-          "rank": 6,
-          "score": 92.9
-        }
-      }
-    },
-    {
       "model": "glm-5",
       "top_appearances": 1,
       "borda_points": 5,
@@ -548,7 +544,7 @@
       }
     },
     {
-      "model": "anthropic/claude-opus-5.5-20260921",
+      "model": "z-ai/glm-5.3-flash-20260826",
       "top_appearances": 1,
       "borda_points": 5,
       "benchmarks": {
@@ -570,13 +566,13 @@
       }
     },
     {
-      "model": "gemini-4-neon",
+      "model": "gpt-6-2-sol",
       "top_appearances": 1,
       "borda_points": 4,
       "benchmarks": {
         "benchlm_math": {
           "rank": 7,
-          "score": 92.5
+          "score": 92.9
         }
       }
     },
@@ -621,6 +617,17 @@
         "benchlm_instructionFollowing": {
           "rank": 8,
           "score": 93.8
+        }
+      }
+    },
+    {
+      "model": "gemini-4-neon",
+      "top_appearances": 1,
+      "borda_points": 3,
+      "benchmarks": {
+        "benchlm_math": {
+          "rank": 8,
+          "score": 92.5
         }
       }
     },

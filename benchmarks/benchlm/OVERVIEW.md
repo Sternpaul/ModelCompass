@@ -89,12 +89,12 @@ _Quantitative reasoning category score._
 | 2 | `gpt-6-2-astra` | 93.800 |
 | 3 | `gpt-6-3-astra` | 93.800 |
 | 4 | `gpt-6-1-sol` | 93.800 |
-| 5 | `gpt-6-astra` | 93.400 |
-| 6 | `gpt-6-2-sol` | 92.900 |
-| 7 | `gemini-4-neon` | 92.500 |
-| 8 | `claude-opus-5-5` | 92 |
-| 9 | `gemini-4-carbon` | 91.600 |
-| 10 | `gpt-6-1-terra` | 91.400 |
+| 5 | `gpt-ada` | 93.800 |
+| 6 | `gpt-6-astra` | 93.400 |
+| 7 | `gpt-6-2-sol` | 92.900 |
+| 8 | `gemini-4-neon` | 92.500 |
+| 9 | `claude-opus-5-5` | 92 |
+| 10 | `gemini-4-carbon` | 91.600 |
 
 ## Multilingual
 
