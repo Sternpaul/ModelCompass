@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-22T11:15:25.880201+00:00",
+    "generated_at": "2026-12-23T11:18:29.964915+00:00",
     "description": "Per-benchmark shortlists. No score mixing. Each list is a pure ranking from one source.",
     "benchmarks": {
       "arena_agent": {
@@ -96,7 +96,7 @@
       "benchlm_math": {
         "source": "https://benchlm.ai/data/models.json",
         "subdir": "benchlm",
-        "model_count": 98,
+        "model_count": 99,
         "top_n": 10
       },
       "benchlm_multilingual": {
@@ -126,7 +126,7 @@
       "or_usage_tokens": {
         "source": "https://openrouter.ai/api/frontend/v1/rankings/models",
         "subdir": "openrouter-usage",
-        "model_count": 643,
+        "model_count": 647,
         "top_n": 10
       }
     }
@@ -493,7 +493,7 @@
         "name": "Claude Opus 5.5",
         "creator": "Anthropic",
         "score": 92,
-        "category_rank": 9
+        "category_rank": 10
       },
       {
         "model": "gemini-4-carbon",
@@ -516,7 +516,7 @@
         "name": "Claude Opus 4.5",
         "creator": "Anthropic",
         "score": 96.5,
-        "category_rank": 26
+        "category_rank": 25
       },
       {
         "model": "qwen3-7-plus",
@@ -595,7 +595,7 @@
         "name": "GPT-6.1 Terra",
         "creator": "OpenAI",
         "score": 91.7,
-        "category_rank": 13
+        "category_rank": 15
       },
       {
         "model": "claude-mythos-5",
@@ -667,14 +667,14 @@
         "name": "GPT-6 Astra",
         "creator": "OpenAI",
         "score": 89.4,
-        "category_rank": 7
+        "category_rank": 8
       },
       {
         "model": "gemini-4-carbon",
         "name": "Gemini 4 Carbon",
         "creator": "Google",
         "score": 87.4,
-        "category_rank": 5
+        "category_rank": 6
       },
       {
         "model": "claude-fable-5-2",
@@ -834,62 +834,62 @@
     "or_usage_tokens": [
       {
         "model": "deepseek/deepseek-v4.1-flash-20261214",
-        "tokens": 120860919407091,
-        "requests": 1298445479,
+        "tokens": 131233802193140,
+        "requests": 1425519102,
         "rank": 1
       },
       {
         "model": "deepseek/deepseek-v4.1-flash-20261017",
-        "tokens": 44056833983218,
-        "requests": 1069660422,
+        "tokens": 39578482941958,
+        "requests": 1031746134,
         "rank": 2
       },
       {
         "model": "deepseek/deepseek-v4.1-flash-20260910",
-        "tokens": 11575036061902,
-        "requests": 425500995,
+        "tokens": 11500273899341,
+        "requests": 416984528,
         "rank": 3
       },
       {
-        "model": "meta/muse-ember-1.1-20261208",
-        "tokens": 10417850645990,
-        "requests": 201141197,
+        "model": "openai/gpt-6-luna-20260922",
+        "tokens": 8143217890074,
+        "requests": 738772783,
         "rank": 4
       },
       {
         "model": "anthropic/claude-opus-5.5-20260921",
-        "tokens": 8568575218447,
-        "requests": 74782307,
+        "tokens": 8025421961321,
+        "requests": 70829122,
         "rank": 5
       },
       {
         "model": "z-ai/glm-5.3-flash-20260826",
-        "tokens": 8442430660015,
-        "requests": 305198531,
+        "tokens": 7752204434098,
+        "requests": 295207204,
         "rank": 6
       },
       {
-        "model": "openai/gpt-6-luna-20260922",
-        "tokens": 8269339276508,
-        "requests": 740956322,
+        "model": "meta/muse-ember-1.1-20261208",
+        "tokens": 6906864642557,
+        "requests": 108361316,
         "rank": 7
       },
       {
         "model": "tencent/hy4-flash-20261116",
-        "tokens": 6266215861378,
-        "requests": 76560772,
+        "tokens": 6268674679137,
+        "requests": 75524690,
         "rank": 8
       },
       {
         "model": "moonshotai/kimi-k3.1-pro-20261023",
-        "tokens": 4804200622584,
-        "requests": 67366089,
+        "tokens": 4713672909203,
+        "requests": 66767923,
         "rank": 9
       },
       {
-        "model": "typesafe/jev-1.13-20260917",
-        "tokens": 4219657491721,
-        "requests": 1085512306,
+        "model": "nvidia/nemotron-3.5-super-vl-20261015",
+        "tokens": 4346999795245,
+        "requests": 56692402,
         "rank": 10
       }
     ]
