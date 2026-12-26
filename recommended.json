@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-25T11:25:46.251098+00:00",
+    "generated_at": "2026-12-26T10:53:29.626746+00:00",
     "description": "Per-benchmark shortlists. No score mixing. Each list is a pure ranking from one source.",
     "benchmarks": {
       "arena_agent": {
@@ -126,7 +126,7 @@
       "or_usage_tokens": {
         "source": "https://openrouter.ai/api/frontend/v1/rankings/models",
         "subdir": "openrouter-usage",
-        "model_count": 654,
+        "model_count": 655,
         "top_n": 10
       }
     }
@@ -623,7 +623,7 @@
         "name": "GPT-6 Astra",
         "creator": "OpenAI",
         "score": 87.8,
-        "category_rank": 5
+        "category_rank": 6
       },
       {
         "model": "gpt-6-2-astra",
@@ -834,62 +834,62 @@
     "or_usage_tokens": [
       {
         "model": "deepseek/deepseek-v4.1-flash-20261214",
-        "tokens": 110674220133888,
-        "requests": 1421137075,
+        "tokens": 107152829542040,
+        "requests": 1445404016,
         "rank": 1
       },
       {
         "model": "deepseek/deepseek-v4.1-flash-20261017",
-        "tokens": 33890680459569,
-        "requests": 955861220,
+        "tokens": 31545795480320,
+        "requests": 922838353,
         "rank": 2
       },
       {
         "model": "deepseek/deepseek-v4.1-flash-20260910",
-        "tokens": 11198263921976,
-        "requests": 406713153,
+        "tokens": 10965747602970,
+        "requests": 398984119,
         "rank": 3
       },
       {
         "model": "openai/gpt-6-luna-20260922",
-        "tokens": 7664925623664,
-        "requests": 720698628,
+        "tokens": 7344467995437,
+        "requests": 705528569,
         "rank": 4
       },
       {
         "model": "z-ai/glm-5.3-flash-20260826",
-        "tokens": 6879241383438,
-        "requests": 279113476,
+        "tokens": 6624821953684,
+        "requests": 270274968,
         "rank": 5
       },
       {
-        "model": "anthropic/claude-opus-5.5-20260921",
-        "tokens": 6767508086312,
-        "requests": 61374494,
+        "model": "meta/muse-ember-1.1-20261208",
+        "tokens": 6359569486608,
+        "requests": 96246066,
         "rank": 6
       },
       {
-        "model": "meta/muse-ember-1.1-20261208",
-        "tokens": 6313789926977,
-        "requests": 91548781,
+        "model": "anthropic/claude-opus-5.5-20260921",
+        "tokens": 5858241341227,
+        "requests": 54888957,
         "rank": 7
       },
       {
-        "model": "tencent/hy4-flash-20261116",
-        "tokens": 5844978756526,
-        "requests": 69142574,
+        "model": "tencent/hy4.1-flash-20261224",
+        "tokens": 5500547293779,
+        "requests": 51914598,
         "rank": 8
       },
       {
         "model": "moonshotai/kimi-k3.1-pro-20261023",
-        "tokens": 5036377820940,
-        "requests": 74061475,
+        "tokens": 5095594741366,
+        "requests": 72683769,
         "rank": 9
       },
       {
-        "model": "nvidia/nemotron-3.5-super-vl-20261015",
-        "tokens": 4058690178026,
-        "requests": 54516452,
+        "model": "tencent/hy4-flash-20261116",
+        "tokens": 4893343513276,
+        "requests": 59471724,
         "rank": 10
       }
     ]
